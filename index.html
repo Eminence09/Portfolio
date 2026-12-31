@@ -58,7 +58,7 @@
         <div class="orbit orbit-two"></div>
         <div class="orbit orbit-three"></div>
         <div class="core"><span>Y<span class="purple">.</span></span><small>BUILD / LEARN / REPEAT</small></div>
-        <span class="float-tag tag-one">{"code": "ideas"}</span><span class="float-tag tag-two">AI · WEB ·
+        <span class="float-tag tag-one">{"code": "ideas"}</span><span class="float-tag tag-two">NETWORKING · WEB ·
           SECURITY</span>
         <span class="spark spark-one">✳</span><span class="spark spark-two">+</span>
       </div>
@@ -72,19 +72,20 @@
       </div>
       <div class="about-grid">
         <div class="about-main reveal">
-          <p class="lead">I’m at the beginning of my engineering journey — curious about how technology works and
+          <p class="lead">Curious about how technology works and
             motivated to create things that make a difference.</p>
-          <p>My interests span web development, backend engineering, artificial intelligence, and digital forensics. I
+          <p>My interests span cybersecutiry, networking, web development, backend engineering, and digital forensics. I
             like experimenting with ideas, understanding systems from the inside out, and improving through hands-on
             projects and collaborative problem-solving.</p>
-          <p>Right now, I’m strengthening my foundations in programming, full-stack development, and computer science
+          <p>Right now, I’m strengthening my foundations in programming, cybersecurity, networking and computer science
             while exploring where I can make the most impact.</p>
         </div>
         <div class="about-side reveal">
           <div class="info-card"><span class="info-label">CURRENT CHAPTER</span><strong>2nd Year</strong><span>Computer
               Science Engineering</span></div>
           <div class="info-card"><span class="info-label">AREAS I'M EXPLORING</span>
-            <div class="chips"><span>Web Engineering</span><span>AI / ML</span><span>Cybersecurity</span><span>Backend
+            <div class="chips"><span>Networking</span><span>Cybersecurity</span><span>Web
+                Engineering</span><span>Backend
                 Systems</span></div>
           </div>
           <div class="info-card"><span class="info-label">MY APPROACH</span><strong>Stay curious. Ship
@@ -104,35 +105,43 @@
           <article class="skill-card reveal">
             <div class="skill-icon">⌘</div>
             <h3>Languages</h3>
-            <p>Programming foundations and browser-side logic.</p>
+            <p>Programming foundations and Logics</p>
             <div class="skill-list">
-              <span>Python</span><span>JavaScript</span><span>C</span><span>C++</span><span>HTML5</span><span>CSS3</span>
+              <span>Python</span><span>C
+                (Learning)</span><span>MySQL</span><span>HTML5</span><span>CSS3</span><span>JavaScript</span>
             </div>
           </article>
           <article class="skill-card reveal">
             <div class="skill-icon">⌁</div>
-            <h3>Web & Backend</h3>
+            <h3>Backend & Databases</h3>
             <p>Building responsive interfaces and server-side applications.</p>
-            <div class="skill-list"><span>Django</span><span>Node.js</span><span>Express.js</span><span>React
-                (learning)</span><span>REST APIs</span></div>
+            <div class="skill-list">
+              <span>Django</span><span>Flask</span><span>PostgreSQL</span><span>MongoDB</span><span>Node.js</span><span>Express.js</span><span>React
+                (learning)</span><span>REST APIs</span>
+            </div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-icon">⌬</div>
+            <h3>Operating System</h3>
+            <p>Understanding and working with different operating systems.</p>
+            <div class="skill-list"><span>Linux</span><span>WSL</span></div>
           </article>
           <article class="skill-card reveal">
             <div class="skill-icon">⟡</div>
             <h3>Tools & Workflow</h3>
             <p>Development, testing, version control, and collaboration.</p>
             <div class="skill-list"><span>Git</span><span>GitHub</span><span>VS
-                Code</span><span>Postman</span><span>Vercel</span></div>
+                Code</span><span>Postman</span><span>Vercel</span><span>Render</span></div>
           </article>
           <article class="skill-card reveal">
             <div class="skill-icon">⌬</div>
             <h3>Concepts</h3>
             <p>Core ideas I’m studying and applying in projects.</p>
             <div class="skill-list"><span>HTTP &
-                APIs</span><span>CRUD</span><span>DOM</span><span>Networking</span><span>Digital
-                Forensics</span><span>AI Prototyping</span></div>
+                APIs</span><span>CRUD</span><span>TCP</span><span>UDP</span><span>Networking</span></div>
           </article>
+
         </div>
-        <p class="small-note">Skill levels are intentionally not rated — this is a learning-in-progress toolkit.</p>
       </div>
     </section>
 
@@ -143,8 +152,19 @@
         <p class="section-intro">A selection of projects and prototypes across web development, security, and applied
           AI.</p>
       </div>
+      <div class="project-filters" role="group" aria-label="Filter projects by domain">
+        <button class="project-filter is-active" type="button" data-domain="all" aria-pressed="true">All</button>
+        <button class="project-filter" type="button" data-domain="cybersecurity"
+          aria-pressed="false">Cybersecurity</button>
+        <button class="project-filter" type="button" data-domain="web-development" aria-pressed="false">Web
+          Development</button>
+        <button class="project-filter" type="button" data-domain="networking" aria-pressed="false">Networking</button>
+        <button class="project-filter project-filter-hackathon" type="button" data-domain="hackathons"
+          aria-pressed="false">Hackathons</button>
+      </div>
+      <p class="project-filter-status" aria-live="polite"></p>
       <div class="projects-grid">
-        <article class="project-card project-featured reveal">
+        <article class="project-card project-featured reveal" data-domains="web-development">
           <div class="project-visual visual-ayu">
             <div class="visual-window">
               <div class="window-bar"><i></i><i></i><i></i><span>AYVORIX / DIGITAL</span></div>
@@ -157,16 +177,18 @@
           <div class="project-content">
             <div class="project-topline"><span>WEB DEVELOPMENT</span><span>01</span></div>
             <h3>AYVORIX — Digital Solutions</h3>
-            <p>A digital agency website concept focused on presenting web development, software engineering, AI
+            <p>A digital agency website focused on presenting web development, software engineering, AI
               solutions, and digital product services through a polished brand experience.</p>
             <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Responsive UI</span>
-            </div><a class="text-link" href="https://github.com/ayvorix/AYVORIX-DIGITAL-SOLUTION" target="_blank"
-              rel="noopener noreferrer">View repository <span>↗</span></a> <a
-              href="https://ayvorix-digital-solution.vercel.app/" target="_blank" rel="noopener noreferrer">visit</a>
+            </div>
+            <div style="display: flex; flex-direction: column;"><a class="text-link"
+                href="https://github.com/ayvorix/AYVORIX-DIGITAL-SOLUTION" target="_blank"
+                rel="noopener noreferrer">View repository <span>↗</span></a> <a class="text-link"
+                href="https://ayvorix-digital-solution.vercel.app/" target="_blank" rel="noopener noreferrer">Launch
+                <span>↗</span></a></div>
           </div>
         </article>
-        </article>
-        <article class="project-card reveal">
+        <article class="project-card reveal" data-domains="web-development">
           <div class="project-visual visual-satellite">
             <div class="satellite">
               <div class="sat-body"></div>
@@ -180,12 +202,17 @@
             <div class="project-topline"><span>AI FOR AGRICULTURE</span><span>02</span></div>
             <h3>Announcement Arsenal</h3>
             <p>Announcement Arsenal</p>
-            <div class="project-tags"><span>Python</span><span>Remote Sensing</span><span>Flask</span><span>Computer
-                Vision</span></div><span class="project-status">HACKATHON PROTOTYPE CONCEPT</span>
+            <div class="project-tags"><span>Python</span><span>Remote Sensing</span><span>Computer
+                Vision</span></div>
+            <div style="display: flex; flex-direction: column;"><a class="text-link"
+                href="https://github.com/ayvorix/AYVORIX-DIGITAL-SOLUTION" target="_blank"
+                rel="noopener noreferrer">View repository <span>↗</span></a> <a class="text-link"
+                href="https://ayvorix-digital-solution.vercel.app/" target="_blank" rel="noopener noreferrer">Launch
+                <span>↗</span></a></div>
           </div>
 
         </article>
-        <article class="project-card reveal">
+        <article class="project-card reveal" data-domains="web-development">
           <div class="project-visual visual-satellite">
             <div class="satellite">
               <div class="sat-body"></div>
@@ -200,10 +227,15 @@
             <h3>Community Forum</h3>
             <p>Community Forum</p>
             <div class="project-tags"><span>Python</span><span>Remote Sensing</span><span>Flask</span><span>Computer
-                Vision</span></div><span class="project-status">HACKATHON PROTOTYPE CONCEPT</span>
-          </div>
+                Vision</span></div>
+            <div style="display: flex; flex-direction: column;"><a class="text-link"
+                href="https://github.com/ayvorix/AYVORIX-DIGITAL-SOLUTION" target="_blank"
+                rel="noopener noreferrer">View repository <span>↗</span></a> <a class="text-link"
+                href="https://ayvorix-digital-solution.vercel.app/" target="_blank" rel="noopener noreferrer">Launch
+                <span>↗</span></a></div>
+          </div>  
         </article>
-        <article class="project-card reveal">
+        <article class="project-card reveal" data-domains="cybersecurity networking">
           <div class="project-visual visual-forensics">
             <div class="terminal">
               <div><b>●</b> LIVE PACKET MONITOR</div>
@@ -222,7 +254,7 @@
             </div><span class="project-status">HACKATHON PROTOTYPE CONCEPT</span>
           </div>
         </article>
-        <article class="project-card reveal">
+        <article class="project-card reveal" data-domains="web-development">
           <div class="project-visual visual-voice">
             <div class="voice-ui">
               <div class="voice-orb">◖</div>
@@ -241,7 +273,7 @@
               rel="noopener noreferrer">Open prototype <span>↗</span></a>
           </div>
         </article>
-        <article class="project-card reveal">
+        <article class="project-card reveal" data-domains="web-development">
           <div class="project-visual visual-satellite">
             <div class="satellite">
               <div class="sat-body"></div>
@@ -257,10 +289,15 @@
             <h3>Image Processing & Data Extraction System</h3>
             <p>Image Processing & Data Extraction System</p>
             <div class="project-tags"><span>Python</span><span>Remote Sensing</span><span>Flask</span><span>Computer
-                Vision</span></div><span class="project-status">HACKATHON PROTOTYPE CONCEPT</span>
+                Vision</span></div>
+            <div style="display: flex; flex-direction: column;"><a class="text-link"
+                href="https://github.com/ayvorix/AYVORIX-DIGITAL-SOLUTION" target="_blank"
+                rel="noopener noreferrer">View repository <span>↗</span></a> <a class="text-link"
+                href="https://ayvorix-digital-solution.vercel.app/" target="_blank" rel="noopener noreferrer">Launch
+                <span>↗</span></a></div>
           </div>
         </article>
-        <article class="project-card reveal">
+        <article class="project-card reveal" data-domains="cybersecurity">
           <div class="project-visual visual-satellite">
             <div class="satellite">
               <div class="sat-body"></div>
@@ -278,7 +315,7 @@
                 Vision</span></div><span class="project-status">HACKATHON PROTOTYPE CONCEPT</span>
           </div>
         </article>
-        <article class="project-card reveal">
+        <article class="project-card reveal" data-domains="cybersecurity">
           <div class="project-visual visual-satellite">
             <div class="satellite">
               <div class="sat-body"></div>
@@ -289,12 +326,183 @@
             <div class="field-lines"></div><span class="visual-index">08 — Reverse Shell.</span>
           </div>
           <div class="project-content">
-            <div class="project-topline"><span>Keylogger</span><span>08</span></div>
-            <h3>Reverese Shell</h3>
-            <p>Reverese Shell</p>
+            <div class="project-topline"><span>Reverse Shell</span><span>08</span></div>
+            <h3>Reverse Shell</h3>
+            <p>Reverse Shell</p>
             <div class="project-tags"><span>Python</span><span>Remote Sensing</span><span>Flask</span><span>Computer
                 Vision</span></div><span class="project-status">HACKATHON PROTOTYPE CONCEPT</span>
           </div>
+        </article>
+        <article class="project-card reveal" data-domains="web-development">
+          <div class="project-visual visual-satellite">
+            <div class="satellite">
+              <div class="sat-body"></div>
+              <div class="sat-panel left"></div>
+              <div class="sat-panel right"></div>
+              <div class="sat-signal"></div>
+            </div>
+            <div class="field-lines"></div><span class="visual-index">09 — TextToSpeech.</span>
+          </div>
+          <div class="project-content">
+            <div class="project-topline"><span>TextToSpeech</span><span>09</span></div>
+            <h3>TextToSpeech</h3>
+            <p>TextToSpeech</p>
+            <div class="project-tags"><span>Python</span><span>Remote Sensing</span><span>Flask</span><span>Computer
+                Vision</span></div>
+            <div style="display: flex; flex-direction: column;"><a class="text-link"
+                href="https://github.com/ayvorix/AYVORIX-DIGITAL-SOLUTION" target="_blank"
+                rel="noopener noreferrer">View repository <span>↗</span></a> <a class="text-link"
+                href="https://ayvorix-digital-solution.vercel.app/" target="_blank" rel="noopener noreferrer">Launch
+                <span>↗</span></a></div>
+          </div>
+        </article>
+        <article class="project-card project-case-study reveal" data-domains="cybersecurity">
+          <div class="case-study-header">
+            <div>
+              <div class="project-topline"><span>CYBERSECURITY CASE STUDY</span><span>REPORT</span></div>
+              <h3>VBT Vulnerability Assessment</h3>
+              <p>Security analysis covering the discovery, evidence, risk impact, and remediation of vulnerabilities
+                identified during an authorized testing engagement.</p>
+            </div>
+            <div class="case-study-status"><span class="status-dot"></span><strong>AUTHORIZED ASSESSMENT</strong></div>
+          </div>
+          <div class="case-study-overview">
+            <div><span>DELIVERABLE</span><strong>Technical report</strong></div>
+            <div><span>FOCUS</span><strong>Vulnerability analysis</strong></div>
+            <div><span>FRAMEWORK</span><strong>Risk-based reporting</strong></div>
+            <div><span>CONFIDENTIALITY</span><strong>Controlled disclosure</strong></div>
+          </div>
+          <div class="case-study-open">
+            <p>Explore the assessment structure, reporting approach, and remediation workflow.</p>
+            <button class="button button-primary" type="button" data-open-case-study>View full report
+              <span>↗</span></button>
+          </div>
+          <dialog class="case-study-dialog" aria-labelledby="vbt-dialog-title">
+            <div class="case-study-dialog-header">
+              <div>
+                <p class="case-study-label">CYBERSECURITY CASE STUDY</p>
+                <h3 id="vbt-dialog-title">VBT Vulnerability Assessment</h3>
+              </div>
+              <button class="case-study-close" type="button" aria-label="Close report"
+                data-close-case-study>&times;</button>
+            </div>
+            <div class="case-study-rail" aria-label="Case study report sections">
+              <a href="#vbt-summary"><span>01</span> Summary</a>
+              <a href="#vbt-scope"><span>02</span> Scope</a>
+              <a href="#vbt-methodology"><span>03</span> Methodology</a>
+              <a href="#vbt-findings"><span>04</span> Findings</a>
+              <a href="#vbt-remediation"><span>05</span> Remediation</a>
+            </div>
+            <div class="case-study-content">
+              <section class="case-study-section" id="vbt-summary">
+                <div class="case-study-number">01</div>
+                <div>
+                  <p class="case-study-label">EXECUTIVE SUMMARY</p>
+                  <h4>Security posture at a glance</h4>
+                  <p>This case study documents the VBT assessment process and presents vulnerabilities in a clear,
+                    evidence-led format. The report distinguishes confirmed findings from observations and prioritizes
+                    action based on exploitability, likely impact, and exposure.</p>
+                </div>
+              </section>
+              <section class="case-study-section" id="vbt-scope">
+                <div class="case-study-number">02</div>
+                <div>
+                  <p class="case-study-label">ASSESSMENT SCOPE</p>
+                  <h4>What was assessed</h4>
+                  <div class="scope-grid">
+                    <div><span>IN-SCOPE</span>
+                      <p>Systems and interfaces explicitly approved for testing.</p>
+                    </div>
+                    <div><span>OUT-OF-SCOPE</span>
+                      <p>Third-party, production, or destructive actions not authorized.</p>
+                    </div>
+                    <div><span>EVIDENCE</span>
+                      <p>Request details, responses, screenshots, logs, and reproducible steps.</p>
+                    </div>
+                    <div><span>OBJECTIVE</span>
+                      <p>Identify weaknesses and recommend proportionate remediation.</p>
+                    </div>
+                  </div>
+                </div>
+              </section>
+              <section class="case-study-section" id="vbt-methodology">
+                <div class="case-study-number">03</div>
+                <div>
+                  <p class="case-study-label">METHODOLOGY</p>
+                  <h4>How findings are validated</h4>
+                  <ol class="case-study-method">
+                    <li><strong>Reconnaissance</strong><span>Identify approved assets, interfaces, and data
+                        flows.</span></li>
+                    <li><strong>Analysis</strong><span>Test suspected weaknesses while recording exact
+                        conditions.</span></li>
+                    <li><strong>Validation</strong><span>Confirm the finding and remove false positives.</span></li>
+                    <li><strong>Risk review</strong><span>Evaluate severity, exposure, and possible business
+                        impact.</span></li>
+                    <li><strong>Reporting</strong><span>Provide reproducible evidence and practical remediation.</span>
+                    </li>
+                  </ol>
+                </div>
+              </section>
+              <section class="case-study-section" id="vbt-findings">
+                <div class="case-study-number">04</div>
+                <div>
+                  <p class="case-study-label">VULNERABILITY FINDINGS</p>
+                  <h4>Finding format</h4>
+                  <div class="finding-template">
+                    <div class="finding-heading">
+                      <span class="severity-badge">RISK</span>
+                      <span>Finding title &amp; affected component</span>
+                    </div>
+                    <dl>
+                      <div>
+                        <dt>DESCRIPTION</dt>
+                        <dd>What weakness exists and how it occurs.</dd>
+                      </div>
+                      <div>
+                        <dt>EVIDENCE</dt>
+                        <dd>Observed requests, responses, logs, or screenshots.</dd>
+                      </div>
+                      <div>
+                        <dt>IMPACT</dt>
+                        <dd>Potential confidentiality, integrity, or availability consequence.</dd>
+                      </div>
+                      <div>
+                        <dt>REPRODUCTION</dt>
+                        <dd>Ordered steps sufficient for the security owner to verify it.</dd>
+                      </div>
+                      <div>
+                        <dt>RECOMMENDATION</dt>
+                        <dd>A prioritized, technically specific remediation action.</dd>
+                      </div>
+                    </dl>
+                  </div>
+                  <p class="case-study-note">Detailed VBT findings will be published only after client validation and
+                    sensitive evidence has been redacted.</p>
+                </div>
+              </section>
+              <section class="case-study-section" id="vbt-remediation">
+                <div class="case-study-number">05</div>
+                <div>
+                  <p class="case-study-label">REMEDIATION &amp; RETEST</p>
+                  <h4>Close the loop securely</h4>
+                  <div class="remediation-grid">
+                    <div><span>1</span><strong>Contain</strong>
+                      <p>Apply temporary controls for immediate risk reduction.</p>
+                    </div>
+                    <div><span>2</span><strong>Remediate</strong>
+                      <p>Fix the root cause and affected configurations.</p>
+                    </div>
+                    <div><span>3</span><strong>Verify</strong>
+                      <p>Retest the original path and related attack paths.</p>
+                    </div>
+                    <div><span>4</span><strong>Monitor</strong>
+                      <p>Track prevention measures and recurring indicators.</p>
+                    </div>
+                  </div>
+                </div>
+              </section>
+            </div>
+          </dialog>
         </article>
       </div>
       <p class="small-note">Some entries describe prototypes or concepts rather than completed production deployments.
@@ -312,7 +520,8 @@
             <div><span class="journey-label">EDUCATION</span>
               <h3>Computer Science Engineering</h3>
               <p>Currently pursuing my second year. Studying programming, web technologies, computer systems,
-                networking, and software development fundamentals.</p><span class="journey-date">UNDERGRADUATE · IN
+                networking, Understanding of Ethical Hacking and software development fundamentals.</p><span
+                class="journey-date">UNDERGRADUATE · IN
                 PROGRESS</span>
             </div>
           </div>
@@ -343,11 +552,11 @@
           projects, and exploring opportunities to grow.</p>
         <div class="contact-actions"><a class="button button-primary"
             href="mailto:your.email@example.com?subject=Hello%20Yash">Send me an email <span>↗</span></a><a
-            class="button button-quiet" href="https://www.linkedin.com/in/ayvorix-tech-47338a419/" target="_blank"
+            class="button button-quiet" href="https://www.linkedin.com/in/yash-banait-b596992b3/" target="_blank"
             rel="noopener noreferrer">LinkedIn <span>↗</span></a></div>
-        <div class="contact-socials"><a href="https://github.com/ayvorix" target="_blank"
-            rel="noopener noreferrer">GITHUB ↗</a><a href="https://www.linkedin.com/in/ayvorix-tech-47338a419/"
-            target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a><span>INDIA · IST</span></div>
+        <div class="contact-socials"><a href="https://github.com/eminence09" target="_blank"
+            rel="noopener noreferrer">GITHUB ↗</a><a href="https://www.linkedin.com/in/yash-banait-b596992b3/"
+            target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a><span>INDIA · GJ05</span></div>
       </div>
     </section>
   </main>
